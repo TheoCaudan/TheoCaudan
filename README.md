@@ -1,11 +1,8 @@
 # Hi, I'm Théo 👋
 
 - 🔐 Cybersecurity Engineer passionate about Red, Blue, and Purple teaming
-- 🏭 Focused on IT/OT security, detection engineering, and offensive tools
-- 💻 Building PurpleBox: a lab for integrated attack & detection validation
-- 🎒 Looking for oppotunities worldwide
+- 🏭 Focused on IT/OT security, IoT and system administration
+- 💻 Building OT-Cyberrange: a lab for integrated attack & detection validation (lab based on the Purdue model)
+- 🎒 Looking for opportunities worldwide
 - 📲 How to reach me: [theocaudan38@gmail.com]
 
-## 🔧 My Top Projects
-- [PurpleBox](work in progress)
-- [Detection Engineering](need to polish and upload)
